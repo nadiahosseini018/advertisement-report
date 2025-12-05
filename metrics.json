@@ -1,0 +1,427 @@
+[ {
+  "app_id" : 0,
+  "country_code" : "",
+  "impressions" : 4,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 0,
+  "country_code" : "IT",
+  "impressions" : 8,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 1,
+  "country_code" : "IT",
+  "impressions" : 21,
+  "clicks" : 1,
+  "revenue" : 2.29003
+}, {
+  "app_id" : 2,
+  "country_code" : "",
+  "impressions" : 31,
+  "clicks" : 2,
+  "revenue" : 2.510376
+}, {
+  "app_id" : 4,
+  "country_code" : "",
+  "impressions" : 17,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 4,
+  "country_code" : "IT",
+  "impressions" : 23,
+  "clicks" : 2,
+  "revenue" : 4.425384
+}, {
+  "app_id" : 4,
+  "country_code" : "UK",
+  "impressions" : 18,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 5,
+  "country_code" : "DE",
+  "impressions" : 21,
+  "clicks" : 1,
+  "revenue" : 0.788711
+}, {
+  "app_id" : 5,
+  "country_code" : "IT",
+  "impressions" : 16,
+  "clicks" : 2,
+  "revenue" : 5.136534
+}, {
+  "app_id" : 5,
+  "country_code" : "US",
+  "impressions" : 29,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 6,
+  "country_code" : "",
+  "impressions" : 59,
+  "clicks" : 2,
+  "revenue" : 2.774401
+}, {
+  "app_id" : 6,
+  "country_code" : "DE",
+  "impressions" : 2,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 6,
+  "country_code" : "US",
+  "impressions" : 19,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 7,
+  "country_code" : "DE",
+  "impressions" : 32,
+  "clicks" : 1,
+  "revenue" : 0.356624
+}, {
+  "app_id" : 7,
+  "country_code" : "IT",
+  "impressions" : 48,
+  "clicks" : 1,
+  "revenue" : 0.934817
+}, {
+  "app_id" : 8,
+  "country_code" : "DE",
+  "impressions" : 13,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 9,
+  "country_code" : "",
+  "impressions" : 21,
+  "clicks" : 1,
+  "revenue" : 2.012665
+}, {
+  "app_id" : 9,
+  "country_code" : "IT",
+  "impressions" : 28,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 9,
+  "country_code" : "US",
+  "impressions" : 29,
+  "clicks" : 2,
+  "revenue" : 2.789852
+}, {
+  "app_id" : 10,
+  "country_code" : "DE",
+  "impressions" : 16,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 10,
+  "country_code" : "US",
+  "impressions" : 22,
+  "clicks" : 2,
+  "revenue" : 1.348501
+}, {
+  "app_id" : 11,
+  "country_code" : "US",
+  "impressions" : 9,
+  "clicks" : 1,
+  "revenue" : 1.785073
+}, {
+  "app_id" : 12,
+  "country_code" : "IT",
+  "impressions" : 21,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 13,
+  "country_code" : "",
+  "impressions" : 23,
+  "clicks" : 1,
+  "revenue" : 1.063414
+}, {
+  "app_id" : 13,
+  "country_code" : "DE",
+  "impressions" : 22,
+  "clicks" : 1,
+  "revenue" : 0.463224
+}, {
+  "app_id" : 13,
+  "country_code" : "US",
+  "impressions" : 33,
+  "clicks" : 2,
+  "revenue" : 2.605671
+}, {
+  "app_id" : 14,
+  "country_code" : "UK",
+  "impressions" : 18,
+  "clicks" : 1,
+  "revenue" : 2.345114
+}, {
+  "app_id" : 14,
+  "country_code" : "US",
+  "impressions" : 8,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 15,
+  "country_code" : "",
+  "impressions" : 38,
+  "clicks" : 1,
+  "revenue" : 1.671825
+}, {
+  "app_id" : 15,
+  "country_code" : "US",
+  "impressions" : 25,
+  "clicks" : 1,
+  "revenue" : 2.135244
+}, {
+  "app_id" : 16,
+  "country_code" : "UK",
+  "impressions" : 18,
+  "clicks" : 4,
+  "revenue" : 7.016603
+}, {
+  "app_id" : 16,
+  "country_code" : "US",
+  "impressions" : 24,
+  "clicks" : 3,
+  "revenue" : 4.983315
+}, {
+  "app_id" : 18,
+  "country_code" : "DE",
+  "impressions" : 16,
+  "clicks" : 1,
+  "revenue" : 0.3882
+}, {
+  "app_id" : 18,
+  "country_code" : "IT",
+  "impressions" : 22,
+  "clicks" : 1,
+  "revenue" : 2.880423
+}, {
+  "app_id" : 19,
+  "country_code" : "",
+  "impressions" : 13,
+  "clicks" : 1,
+  "revenue" : 1.322516
+}, {
+  "app_id" : 19,
+  "country_code" : "DE",
+  "impressions" : 28,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 19,
+  "country_code" : "UK",
+  "impressions" : 30,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 19,
+  "country_code" : "US",
+  "impressions" : 3,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 20,
+  "country_code" : "",
+  "impressions" : 22,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 20,
+  "country_code" : "IT",
+  "impressions" : 3,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 21,
+  "country_code" : "DE",
+  "impressions" : 14,
+  "clicks" : 2,
+  "revenue" : 1.172445
+}, {
+  "app_id" : 21,
+  "country_code" : "IT",
+  "impressions" : 30,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 22,
+  "country_code" : "DE",
+  "impressions" : 26,
+  "clicks" : 2,
+  "revenue" : 4.960972
+}, {
+  "app_id" : 22,
+  "country_code" : "IT",
+  "impressions" : 38,
+  "clicks" : 3,
+  "revenue" : 7.970356
+}, {
+  "app_id" : 23,
+  "country_code" : "US",
+  "impressions" : 42,
+  "clicks" : 3,
+  "revenue" : 4.550725
+}, {
+  "app_id" : 24,
+  "country_code" : "",
+  "impressions" : 37,
+  "clicks" : 1,
+  "revenue" : 0.105223
+}, {
+  "app_id" : 24,
+  "country_code" : "UK",
+  "impressions" : 32,
+  "clicks" : 2,
+  "revenue" : 3.432455
+}, {
+  "app_id" : 25,
+  "country_code" : "",
+  "impressions" : 27,
+  "clicks" : 1,
+  "revenue" : 2.153987
+}, {
+  "app_id" : 25,
+  "country_code" : "UK",
+  "impressions" : 18,
+  "clicks" : 1,
+  "revenue" : 1.849348
+}, {
+  "app_id" : 26,
+  "country_code" : "DE",
+  "impressions" : 28,
+  "clicks" : 1,
+  "revenue" : 1.588118
+}, {
+  "app_id" : 26,
+  "country_code" : "US",
+  "impressions" : 20,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 27,
+  "country_code" : "IT",
+  "impressions" : 33,
+  "clicks" : 1,
+  "revenue" : 0.582097
+}, {
+  "app_id" : 28,
+  "country_code" : "US",
+  "impressions" : 38,
+  "clicks" : 4,
+  "revenue" : 8.32708
+}, {
+  "app_id" : 29,
+  "country_code" : "",
+  "impressions" : 14,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 29,
+  "country_code" : "DE",
+  "impressions" : 1,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 30,
+  "country_code" : "",
+  "impressions" : 15,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 30,
+  "country_code" : "DE",
+  "impressions" : 11,
+  "clicks" : 2,
+  "revenue" : 4.589644
+}, {
+  "app_id" : 30,
+  "country_code" : "US",
+  "impressions" : 61,
+  "clicks" : 6,
+  "revenue" : 5.911654
+}, {
+  "app_id" : 32,
+  "country_code" : "DE",
+  "impressions" : 14,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 32,
+  "country_code" : "UK",
+  "impressions" : 15,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 33,
+  "country_code" : "US",
+  "impressions" : 12,
+  "clicks" : 1,
+  "revenue" : 1.853479
+}, {
+  "app_id" : 34,
+  "country_code" : "",
+  "impressions" : 19,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 34,
+  "country_code" : "DE",
+  "impressions" : 34,
+  "clicks" : 2,
+  "revenue" : 3.698559
+}, {
+  "app_id" : 34,
+  "country_code" : "IT",
+  "impressions" : 26,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 35,
+  "country_code" : "IT",
+  "impressions" : 29,
+  "clicks" : 1,
+  "revenue" : 0.242942
+}, {
+  "app_id" : 35,
+  "country_code" : "US",
+  "impressions" : 10,
+  "clicks" : 0,
+  "revenue" : 0.0
+}, {
+  "app_id" : 38,
+  "country_code" : "",
+  "impressions" : 20,
+  "clicks" : 1,
+  "revenue" : 1.801546
+}, {
+  "app_id" : 38,
+  "country_code" : "IT",
+  "impressions" : 68,
+  "clicks" : 2,
+  "revenue" : 2.596509
+}, {
+  "app_id" : 39,
+  "country_code" : "US",
+  "impressions" : 13,
+  "clicks" : 1,
+  "revenue" : 1.319781
+}, {
+  "app_id" : 40,
+  "country_code" : "DE",
+  "impressions" : 58,
+  "clicks" : 4,
+  "revenue" : 5.879892
+}, {
+  "app_id" : 40,
+  "country_code" : "US",
+  "impressions" : 51,
+  "clicks" : 0,
+  "revenue" : 0.0
+} ]
